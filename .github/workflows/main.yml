@@ -1,0 +1,16 @@
+name: "vaibhav"
+
+on:
+  push:
+    branches:
+      - 'features/**'
+      - 'main'
+      - 'hotfixes/**'
+
+jobs:
+  vaibhavgithub:
+    name: vaibhav
+    runs-on: vaibhav
+    steps:
+      - name: Say Hello
+        run: echo "Hello from Vaibhav's workflow!"
